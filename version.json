@@ -1,8 +1,8 @@
 {
-  "versionCode": 168,
-  "versionName": "2.64.1",
-  "apkUrl": "https://github.com/Alexbaldallo/world_seeker_releases/releases/download/v2.64.1/world_seeker_2.64.1.apk",
-  "notas": "2.64.1: el apodo ya no se vuelve a pedir en cada entrada",
+  "versionCode": 169,
+  "versionName": "2.65.0",
+  "apkUrl": "https://github.com/Alexbaldallo/world_seeker_releases/releases/download/v2.65.0/world_seeker_2.65.0.apk",
+  "notas": "2.65.0: el momento de descubrir se oye, se siente y brilla",
   "obligatoria": false,
-  "sha256": "128e2495de662d25b8ff82dec0d7449c369cfb1e211536a2f9c3dc5d539c7cec"
+  "sha256": "5789c1596a8737da4eb228eed6f31438e1f4c94dc91e6ed20e6c8b5a0922b5ad"
 }
